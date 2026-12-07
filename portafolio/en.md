@@ -7,7 +7,7 @@ summary: PMBOK 8 planning and control plus a bundle-sales demo with a stock ledg
 projectStatus: completed
 stack: [PMBOK 8, ProjectLibre, HTML, CSS, JavaScript]
 repoUrl: https://github.com/mrln-trrs/lrpd-productos-compuestos
-demoUrl: https://mrln-trrs.github.io/lrpd-productos-compuestos/
+demoUrl: https://mte-portafolio.vercel.app/en/projects/gestion-proyectos-cnd/showcase
 startedAt: 2026-08-20
 ---
 

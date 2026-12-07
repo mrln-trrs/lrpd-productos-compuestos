@@ -1,4 +1,5 @@
 ---
+id: MQQrTH4s3EkAxu8L4RgX
 title: Productos compuestos — gestión de un proyecto con PMBOK 8
 excerpt: Proyecto final de Gestión de Proyectos (UPSJB 2026-II) para mejorar la gestión de productos compuestos de una tienda de decoración, con EDT, cronograma, costos, riesgos, valor ganado y una demo interactiva.
 status: draft

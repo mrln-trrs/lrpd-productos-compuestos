@@ -1,4 +1,5 @@
 ---
+id: MQQrTH4s3EkAxu8L4RgX
 title: Bundled products — running a project with PMBOK 8
 excerpt: Final project for Project Management (UPSJB 2026-II) to improve how a home-decor store manages bundled products, with WBS, schedule, costs, risks, earned value and an interactive demo.
 status: draft
